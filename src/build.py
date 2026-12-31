@@ -34,6 +34,8 @@ for l in R('streets.txt').splitlines():
 BLOGS={'nh':('the Nashville History blog','https://nashvillehistory.blogspot.com/','.html'),
  'hn':('Historic Nashville','https://historicnashville.wordpress.com/','/'),
  'nhn':('the Nashville Historical Newsletter','https://nashvillehistoricalnewsletter.com/','/'),
+ 'nhf':('the Nashville Historical Foundation','https://www.nashvillehistoricalfoundation.org/articles/',''),
+ 'npl':('the Nashville Public Library blog','https://library.nashville.gov/blog/',''),
  'nhd':('the Nashville History blog','https://nashvillehistorydotnet.wordpress.com/','/')}
 def blogurl(x):
     k,_,s=x.partition(':') if ':' in x else ('nh','',x)
