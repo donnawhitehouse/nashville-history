@@ -30,6 +30,18 @@ G=json.loads(R('streets.json'))
 for l in R('streets.txt').splitlines():
     n,_,k,t=l.split('|');g=G[n];big=max(g,key=len);u,w=SU[k]
     P.append(dict(id='street-'+re.sub(r'\W+','-',n.lower()).strip('-'),s='street',n=n,p=big[len(big)//2],g=g,a='Street name story',t=t,c='Summarized from '+w+'. Route from Metro Nashville Open Data.',u=u,w=w))
+# Marker database list: names and locations only. A marker that is also a city marker becomes a link on that entry.
+def key(n): return re.sub(r'[^a-z0-9]','',re.sub(r'^(the|site of)\b|[,/(].*$','',n.lower().replace('saint ','st. ')))
+def feet(a,b): return (((a[0]-b[0])*364000)**2+((a[1]-b[1])*294000)**2)**.5
+have={p['id'] for p in P};city=[p for p in P if p['s']=='metro'];merged=0
+for m,n,lat,lon,c in json.loads(R('hmdb_list.json')):
+    if f'hmdb-{m}' in have: continue
+    u=f'https://www.hmdb.org/m.asp?m={m}'
+    same=[p for p in city if key(p['n']) and key(p['n'])==key(n) and feet(p['p'],[lat,lon])<700]
+    if same:
+        same[0].setdefault('l',[]).append([n+' on HMdb.org',u]);merged+=1;continue
+    P.append(dict(id=f'hmdb-{m}',s='hmdb',n=n,p=[lat,lon],a=c,t='',u=u))
+print('merged with city markers:',merged)
 assert len({p['id'] for p in P})==len(P)
 L=os.path.join(H,'leaflet/')
 css=re.sub(r'url\([^)]*\)','none',open(L+'leaflet.css').read());js=open(L+'leaflet.js').read().replace('//# sourceMappingURL=leaflet.js.map','')
