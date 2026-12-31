@@ -30,6 +30,15 @@ G=json.loads(R('streets.json'))
 for l in R('streets.txt').splitlines():
     n,_,k,t=l.split('|');g=G[n];big=max(g,key=len);u,w=SU[k]
     P.append(dict(id='street-'+re.sub(r'\W+','-',n.lower()).strip('-'),s='street',n=n,p=big[len(big)//2],g=g,a='Street name story',t=t,c='Summarized from '+w+'. Route from Metro Nashville Open Data.',u=u,w=w))
+# Blog posts about one place. Key: site name and address prefix. blog_links.txt adds a post as a link on a place that already exists.
+BLOGS={'nh':('the Nashville History blog','https://nashvillehistory.blogspot.com/','.html')}
+def blogurl(x):
+    k,_,s=x.partition(':') if ':' in x else ('nh','',x)
+    return BLOGS[k][0],BLOGS[k][1]+s+BLOGS[k][2]
+for l in R('blog.txt').splitlines():
+    n,ll,a,x,t=l.split('|');lat,lon=map(float,ll.split(','));assert 35.9<lat<36.5 and -87.1<lon<-86.4,l
+    w,u=blogurl(x)
+    P.append(dict(id='blog-'+re.sub(r'\W+','-',n.lower()).strip('-'),s='blog',n=n,p=[lat,lon],a=a,t=t,c='Summarized from '+w+'. Some of these are private homes, so please look from the street.',u=u,w=w))
 PH=json.loads(R('mine_photos.json'));FREE=json.loads(R('free_photos.json'))
 for p in json.loads(R('mine.json')):
     if p['id'] in PH: p['ph']=[['photos/'+x,'From my map collection. Original source not recorded.'] for x in PH[p['id']]]
@@ -46,6 +55,10 @@ for m,n,lat,lon,c in json.loads(R('hmdb_list.json')):
     if same:
         same[0].setdefault('l',[]).append([n+' on HMdb.org',u]);merged+=1;continue
     P.append(dict(id=f'hmdb-{m}',s='hmdb',n=n,p=[lat,lon],a=c,t='',u=u))
+for l in R('blog_links.txt').splitlines():
+    i,x,label=l.split('|');m=[p for p in P if p['id'].startswith(i)];w,u=blogurl(x)
+    m=[p for p in m if p['id']==i] or m;assert len(m)==1,(l,[p['id'] for p in m])
+    m[0].setdefault('l',[]).append([label+', on '+w,u])
 print('merged with city markers:',merged)
 assert len({p['id'] for p in P})==len(P)
 L=os.path.join(H,'leaflet/')

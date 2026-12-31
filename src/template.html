@@ -56,14 +56,14 @@ footer{border-top:1px solid var(--line);padding:18px 0 40px;color:var(--mute);fo
 <section><div class="tools"><input id="q" type="search" placeholder="Search names and history" aria-label="Search"><span id="f" class="tools"></span></div>
 <ul id="list"></ul><button id="more">Show more places</button></section>
 </main>
-<footer><div class="wrap">Marker information and photos from <a href="https://www.hmdb.org/">HMdb.org</a>, credited to each contributor. Street name stories summarized from StyleBlueprint and WKRN. House histories summarized from <a href="https://www.historythroughhomes.com/">History Through Homes</a>. Some old pictures from the Library of Congress and Wikimedia Commons, with no known copyright restrictions. City markers from <a href="https://datanashvillegov-nashville.hub.arcgis.com/datasets/f33000bf629f49bd8eb3383fc42cbe8a_0/explore">Metro Nashville Open Data</a>. National Register places from <a href="https://en.wikipedia.org/wiki/National_Register_of_Historic_Places_listings_in_Davidson_County,_Tennessee">Wikipedia</a>, CC BY-SA. Non-commercial page. Locations can be off by a building or two.</div></footer>
+<footer><div class="wrap">Marker information and photos from <a href="https://www.hmdb.org/">HMdb.org</a>, credited to each contributor. Street name stories summarized from StyleBlueprint and WKRN. House histories summarized from <a href="https://www.historythroughhomes.com/">History Through Homes</a>. Blog stories summarized from <a href="https://nashvillehistory.blogspot.com/">Nashville History</a>. Some old pictures from the Library of Congress and Wikimedia Commons, with no known copyright restrictions. City markers from <a href="https://datanashvillegov-nashville.hub.arcgis.com/datasets/f33000bf629f49bd8eb3383fc42cbe8a_0/explore">Metro Nashville Open Data</a>. National Register places from <a href="https://en.wikipedia.org/wiki/National_Register_of_Historic_Places_listings_in_Davidson_County,_Tennessee">Wikipedia</a>, CC BY-SA. Non-commercial page. Locations can be off by a building or two.</div></footer>
 <dialog id="dlg" aria-labelledby="dt"></dialog>
 <script>/*LEAFLET_JS*/</script>
 <script>const PLACES=/*DATA*/[];const PREVIEW=/*PREVIEW*/false;</script>
 <script>{
 const $=i=>document.getElementById(i),esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 const web=u=>/^(https:\/\/|photos\/[\w.-]+$)/.test(u||'')?u:'';
-const SRC={hmdb:['Marker','#b4531f'],nrhp:['National Register','#1f6f5c'],metro:['City marker','#2d5f9a'],home:['Historic home','#a87b12'],street:['Street name','#7a4fb0'],mine:['My places','#8a3a78']};
+const SRC={hmdb:['Marker','#b4531f'],nrhp:['National Register','#1f6f5c'],metro:['City marker','#2d5f9a'],home:['Historic home','#a87b12'],street:['Street name','#7a4fb0'],blog:['Blog story','#0b7285'],mine:['My places','#8a3a78']};
 const AT=75; // metres that count as "you are here"
 let pick=null,me=null,acc=0,pretend=false,watch=null,first=false,shown=40,q='',on=new Set(Object.keys(SRC)),dot=null,ring=null;
 const p0=p=>!PREVIEW&&p.s==='mine'&&p.ph;
@@ -101,7 +101,7 @@ function open(id){const p=PLACES.find(x=>x.id===id);if(!p)return;const D=$('dlg'
  D.innerHTML='<div class="in"><div class="top"><span>'+esc(SRC[p.s][0]+(me?', '+far(nr.d)+' away':''))+'</span><button id="x">Close</button></div><h2 id="dt">'+esc(p.n)+'</h2><div class="q">'+esc(p.a)+'</div>'
  +(PREVIEW?'':(p.ph||[]).filter(f=>web(f[0])).map(f=>'<figure><img loading="lazy" alt="'+esc(p.n)+'" src="'+esc(f[0])+'"><figcaption>'+(p.s==='mine'?'':'Photo: ')+esc(f[1])+(p.s==='hmdb'?', from HMdb.org':'')+(web(f[3])?' <a target="_blank" rel="noopener" href="'+esc(f[3])+'">'+esc(f[2])+'</a>':'')+'</figcaption></figure>').join(''))
  +'<p>'+esc(p.t||'The marker’s full text and photos are on HMdb.org. Tap the link below to read it.')+'</p>'+(p.c?'<p class="q">'+esc(p.c)+'</p>':'')
- +'<div class="links">'+(web(p.u)?'<a target="_blank" rel="noopener" href="'+esc(p.u)+'">'+(p.s==='hmdb'?'Read the marker and see photos on HMdb.org':p.s==='nrhp'?'Look it up on Wikipedia':p.s==='street'?'Read the article on '+esc(p.w):p.s==='home'?'Full story on History Through Homes':p.s==='metro'?'About the city marker program':'Read more')+'</a>':'')+(p.l||[]).filter(x=>web(x[1])).map(x=>'<a target="_blank" rel="noopener" href="'+esc(x[1])+'">'+esc(x[0])+'</a>').join('')
+ +'<div class="links">'+(web(p.u)?'<a target="_blank" rel="noopener" href="'+esc(p.u)+'">'+(p.s==='hmdb'?'Read the marker and see photos on HMdb.org':p.s==='nrhp'?'Look it up on Wikipedia':p.s==='street'?'Read the article on '+esc(p.w):p.s==='blog'?'Full story on '+esc(p.w):p.s==='home'?'Full story on History Through Homes':p.s==='metro'?'About the city marker program':'Read more')+'</a>':'')+(p.l||[]).filter(x=>web(x[1])).map(x=>'<a target="_blank" rel="noopener" href="'+esc(x[1])+'">'+esc(x[0])+'</a>').join('')
  +'<a target="_blank" rel="noopener" href="https://maps.apple.com/?daddr='+(nr?nr.q:p.p).join(',')+'">Directions</a></div><div class="row"><button id="pt">Pretend I am here</button></div></div>';
  D.querySelectorAll('img').forEach(i=>i.onerror=()=>i.closest('figure').remove());
  $('x').onclick=()=>D.close();$('pt').onclick=()=>{D.close();stop();$('spot').value='';pick=p;place(p.p,0,true);scrollTo(0,0)};D.showModal();D.scrollTop=0}
@@ -119,7 +119,7 @@ $('loc').onclick=()=>{if(watch!==null){stop();return}
  e=>{if(e.code!==1&&me&&!pretend)return;stop();$('here').innerHTML='<h2>I could not find you</h2><p>'+(e.code===1?'Location is turned off for this page. On iPhone or iPad, open Settings, then Privacy & Security, Location Services, Safari Websites, and choose While Using. Then reload.':'No location signal yet. Step outside or turn on Wi-Fi, then try again.')+'</p>'},{enableHighAccuracy:true,maximumAge:5000,timeout:30000})};
 $('spot').innerHTML='<option value="">Pretend I am at…</option>'+PLACES.filter(p=>p.t).sort((a,b)=>a.n.localeCompare(b.n)).map(p=>'<option value="'+esc(p.id)+'">'+esc(p.n+(p.s==='nrhp'?' (National Register)':''))+'</option>').join('');
 $('spot').onchange=e=>{const p=PLACES.find(x=>x.id===e.target.value);if(p){stop();pick=p;place(p.p,0,true)}};
-$('f').innerHTML=Object.keys(SRC).filter(k=>PLACES.some(p=>p.s===k)).map(k=>'<button aria-pressed="true" data-s="'+k+'">'+SRC[k][0]+'s</button>').join('').replace('Registers','Register').replace('placess','places');
+$('f').innerHTML=Object.keys(SRC).filter(k=>PLACES.some(p=>p.s===k)).map(k=>'<button aria-pressed="true" data-s="'+k+'">'+SRC[k][0]+'s</button>').join('').replace('Registers','Register').replace('placess','places').replace('storys','stories');
 $('f').onclick=e=>{const b=e.target.closest('[data-s]');if(!b)return;const k=b.dataset.s;on.has(k)?on.delete(k):on.add(k);b.setAttribute('aria-pressed',on.has(k));shown=40;draw();plot()};
 let t;$('q').oninput=e=>{q=e.target.value;shown=40;clearTimeout(t);t=setTimeout(()=>{draw();plot()},150)};
 $('more').onclick=()=>{shown+=40;draw()};
