@@ -30,6 +30,10 @@ G=json.loads(R('streets.json'))
 for l in R('streets.txt').splitlines():
     n,_,k,t=l.split('|');g=G[n];big=max(g,key=len);u,w=SU[k]
     P.append(dict(id='street-'+re.sub(r'\W+','-',n.lower()).strip('-'),s='street',n=n,p=big[len(big)//2],g=g,a='Street name story',t=t,c='Summarized from '+w+'. Route from Metro Nashville Open Data.',u=u,w=w))
+PH=json.loads(R('mine_photos.json'))
+for p in json.loads(R('mine.json')):
+    if p['id'] in PH: p['ph']=[['photos/'+x,'From my map collection. Original source not recorded.'] for x in PH[p['id']]]
+    P.append(p)
 # Marker database list: names and locations only. A marker that is also a city marker becomes a link on that entry.
 def key(n): return re.sub(r'[^a-z0-9]','',re.sub(r'^(the|site of)\b|[,/(].*$','',n.lower().replace('saint ','st. ')))
 def feet(a,b): return (((a[0]-b[0])*364000)**2+((a[1]-b[1])*294000)**2)**.5
