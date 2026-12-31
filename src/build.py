@@ -31,7 +31,10 @@ for l in R('streets.txt').splitlines():
     n,_,k,t=l.split('|');g=G[n];big=max(g,key=len);u,w=SU[k]
     P.append(dict(id='street-'+re.sub(r'\W+','-',n.lower()).strip('-'),s='street',n=n,p=big[len(big)//2],g=g,a='Street name story',t=t,c='Summarized from '+w+'. Route from Metro Nashville Open Data.',u=u,w=w))
 # Blog posts about one place. Key: site name and address prefix. blog_links.txt adds a post as a link on a place that already exists.
-BLOGS={'nh':('the Nashville History blog','https://nashvillehistory.blogspot.com/','.html')}
+BLOGS={'nh':('the Nashville History blog','https://nashvillehistory.blogspot.com/','.html'),
+ 'hn':('Historic Nashville','https://historicnashville.wordpress.com/','/'),
+ 'nhn':('the Nashville Historical Newsletter','https://nashvillehistoricalnewsletter.com/','/'),
+ 'nhd':('the Nashville History blog','https://nashvillehistorydotnet.wordpress.com/','/')}
 def blogurl(x):
     k,_,s=x.partition(':') if ':' in x else ('nh','',x)
     return BLOGS[k][0],BLOGS[k][1]+s+BLOGS[k][2]
@@ -56,7 +59,7 @@ for m,n,lat,lon,c in json.loads(R('hmdb_list.json')):
         same[0].setdefault('l',[]).append([n+' on HMdb.org',u]);merged+=1;continue
     P.append(dict(id=f'hmdb-{m}',s='hmdb',n=n,p=[lat,lon],a=c,t='',u=u))
 for l in R('blog_links.txt').splitlines():
-    i,x,label=l.split('|');m=[p for p in P if p['id'].startswith(i)];w,u=blogurl(x)
+    i,x,label=l.split('|');m=[p for p in P if p['id']==i] or [p for p in P if p['id'].startswith(i)];w,u=blogurl(x)
     m=[p for p in m if p['id']==i] or m;assert len(m)==1,(l,[p['id'] for p in m])
     m[0].setdefault('l',[]).append([label+', on '+w,u])
 print('merged with city markers:',merged)

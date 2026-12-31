@@ -19,3 +19,84 @@ hmdb-221482|2012/04/shelby-park-100th-anniversay|Shelby Park and Bottoms
 mine-woodland-st-bridge-iced|2008/09/nashville-bridges|Nashville's river bridges
 hmdb-147752|2012/10/the-first-bridge-over-cumberland|The first bridge
 hmdb-163418|2012/10/haysborough-and-spring-hill|Haysborough and Spring Hill
+mine-sam-davis-hotel|hn:2009/03/16/sam-davis-hotel|The Sam Davis Hotel
+mine-duncan-hotel|hn:2009/03/16/duncan-hotel|The Duncan Hotel
+mine-duncan-hotel|nhn:2021/11/12/banquet-at-the-duncan|A banquet at the Duncan, 1889
+mine-tulane-hotel-1912|hn:2009/03/09/hotel-tulane|The Hotel Tulane
+mine-tulane-hotel-1912|hn:2009/07/17/the-nicholson-house|The Nicholson House, here before
+mine-noel-hotel|hn:2009/01/16/noel-hotel|The Noel Hotel
+mine-allen-hotel|hn:2009/01/15/allen-hotel|The Allen Hotel
+mine-james-robertson-hotel|hn:2009/02/12/james-robertson-hotel|The James Robertson Hotel
+mine-andrew-jackson-hotel|hn:2009/02/20/andrew-jackson-hotel|The Andrew Jackson Hotel
+mine-hermitage-hotel|hn:2009/03/10/hermitage-hotel|The Hermitage Hotel
+mine-hermitage-hotel|nhn:2021/11/13/hermitage-hotel-memories-since-1929|Hermitage Hotel memories since 1929
+mine-maxwell-house-hotel|hn:2009/03/05/maxwell-house-hotel|The Maxwell House
+mine-anchor-motel|hn:2009/01/29/anchor-motel|The Anchor Motel
+mine-stahlman-building-1905|hn:2009/01/26/the-stahlman-building|The Stahlman Building
+mine-jim-reed-chevrolet|hn:2009/04/29/jim-reed-chevrolet|Jim Reed Chevrolet
+mine-capitol-chevrolet-1940|hn:2009/04/29/capitol-chevrolet|Capitol Chevrolet
+mine-greyhound-bus-station|hn:2009/02/13/southeastern-grayhound-lines|Southeastern Greyhound Lines
+mine-vauxhall-apartments|hn:2009/07/02/the-vauxhall|The Vauxhall
+mine-union-station|hn:2009/03/18/union-station|Union Station
+mine-ward-seminary|hn:2009/04/20/ward-seminary|Ward Seminary
+mine-ward-seminary|hn:2014/12/03/ward-seminary-2|More on Ward Seminary
+mine-warner-school|hn:2014/09/15/warner-school|Warner School
+mine-original-tn-school-for-the-blind|hn:2009/03/05/tennesse-school-for-the-blind|The School for the Blind
+mine-old-masonic-home|hn:2009/03/05/masonic-widows-childrens-home|The Masonic Home
+mine-vine-street-temple|hn:2009/01/09/29|Vine Street Temple
+mine-temple-jewish-cemetary|hn:2009/02/19/jewish-cemetery|The Jewish Cemetery
+mine-tennessee-state-prison|hn:2009/02/17/tennessee-state-prison|Tennessee State Prison
+mine-glendale-park|hn:2009/04/06/glendale-park|Glendale Park
+mine-first-baptist-church|hn:2009/01/15/first-baptist-church|First Baptist Church
+mine-city-hospital|hn:2009/03/03/general-hospital|General Hospital
+mine-union-occupation|hn:2009/01/13/nashville-during-occupation|Nashville during the occupation
+mine-woodland-st-bridge-iced-over-river|hn:2009/03/26/frozen-cumberland|The frozen Cumberland
+mine-woodland-st-bridge-iced-over-river|nhn:2021/11/19/the-suspension-bridge|The 1850 suspension bridge
+mine-buford-college|nhn:2021/10/12/strength-and-beauty-buford-college-of-nashville-1901-1920|The story of Buford College
+mine-city-market|nhn:2021/10/16/the-old-nashville-market-house-1828-1937|The old Market House
+mine-public-square-east|nhn:2021/10/15/nashvilles-city-hotel|Nashville's City Hotel
+mine-public-square|nhn:2021/10/15/1814-nashville-fire|The great fire of 1814
+mine-3rd-court-house|nhn:2021/10/11/courthouses-of-davidson-county-tennessee|All the courthouses on the square
+mine-melrose-estate|nhn:2021/10/16/woodlawn-memorial-park|Melrose and Woodlawn Memorial Park
+mine-ryman-and-5th-ave-synagogue|nhn:2021/10/20/the-nashville-theatres-of-1900|The theaters of 1900
+mine-todd-knob|nhn:2021/10/14/governor-a-h-roberts-and-his-donelson-farm|Governor Roberts and Todd's Knob
+metro-dfd2a00b|hn:2009/04/14/riverside-sanitarium|Riverside Sanitarium
+metro-554884f9|hn:2009/03/27/st-cecilia-academy|St. Cecilia Academy
+metro-dde27047|hn:2009/03/31/radnor-college|Radnor College
+metro-dde27047|nhn:2021/10/14/a-n-eshman-and-radnor-college|The man behind Radnor College
+metro-617bf81b|hn:2009/01/19/saint-thomas-hospital|St. Thomas Hospital
+metro-62e9f0a9|hn:2009/03/26/asylum-for-the-insane|The old asylum
+metro-1a175917|hn:2009/03/02/marathon-motors|Marathon Motors
+metro-a0c04231|hn:2009/01/21/treaty-oak|The Treaty Oak
+nrhp-morris-memorial-building|hn:2009/02/16/morris-memorial-building|The Morris Memorial Building
+hmdb-273303|hn:2009/04/21/werthan-bag-company|Werthan Bag Company
+hmdb-147553|hn:2009/03/09/greenwood-park|Greenwood Park
+hmdb-147553|nhn:2021/11/04/walker-taylor-and-carr-the-men-behind-nashvilles-african-american-parks-and-cemeteries|The men behind the parks and cemeteries
+hmdb-151767|nhn:2021/10/13/touring-elm-hill-pike|A tour of Elm Hill Pike
+hmdb-74346|hn:2009/07/06/home-of-captain-william-driver|Captain Driver's home
+hmdb-214917|nhn:2021/11/25/william-drivers-flag|The flag at Driver's grave
+hmdb-214918|nhn:2021/12/17/the-zollicoffer-marling-duel-1852|The editors' gunfight of 1852
+hmdb-204705|nhn:2022/01/20/the-true-history-of-the-ivy-rock|The true story of the Ivy Rock
+hmdb-175150|nhn:2022/01/23/buchanans-station-and-cemetery|Buchanan's Station and Cemetery
+hmdb-76476|nhn:2021/11/15/battle-of-nashville-monument-the-1997-1999-restoration|How the monument was saved
+hmdb-4507|nhn:2021/11/09/the-stieglitz-collection-at-fisk-university|The Stieglitz Collection
+hmdb-76477|nhn:2021/10/20/their-dust-dispersed-on-many-fields-the-confederate-circle-at-mt-olivet-cemetery|The soldiers in Confederate Circle
+hmdb-81477|nhn:2021/10/11/the-gilding-of-nashvilles-athena-parthenos|How Athena got her gold
+hmdb-193454|nhn:2021/10/12/the-robertson-monument-from-exposition-capstone-to-centennial-park-monolith|The Robertson Monument
+hmdb-147752|nhn:2021/10/16/no-lighted-segars-rules-for-nashvilles-first-bridge|Rules for the first bridge
+nrhp-cameron-school|nhn:2021/10/24/with-all-deliberate-speed-the-desegregation-of-cameron-high-school|Desegregating Cameron High School
+nrhp-tennessee-state-capitol|nhn:2021/10/13/a-mortal-shooting-in-the-tennessee-state-capitol|The 1895 shooting in the Capitol
+nrhp-clover-bottom-farm|nhn:2021/10/14/clover-bottom-beach|Clover Bottom Beach
+nrhp-clover-bottom-farm|nhn:2021/10/29/a-pioneer-history-of-stones-river-near-the-clover-bottoms|Pioneers at the Clover Bottoms
+metro-657a4159|nhn:2021/10/20/the-rebirth-of-germantown|The rebirth of Germantown
+metro-df6427f5|nhn:2021/11/11/cohn-high-school-50th-reunion-of-the-class-of-1954remembrances-of-things-past|Remembering Cohn High
+metro-692c49e7|nhn:2021/10/12/duncan-college-preparatory-school-for-boys|Duncan School
+metro-734ddf19|nhn:2021/10/12/a-history-of-the-buchanan-log-house|The Buchanan Log House
+metro-54cf003d|nhn:2021/10/14/the-historic-mud-tavern-community|The Mud Tavern community
+metro-cdbcab03|nhn:2021/10/12/a-summary-history-of-the-belmont-church|A history of Belmont Church
+metro-8b5c32bf|nhn:2021/10/12/memories-of-cornelia-fort|Memories of Cornelia Fort
+metro-032d6292|nhn:2021/10/18/a-woman-challenged-the-life-of-granny-white|The life of Granny White
+metro-a63cc4f7|nhn:2021/10/11/a-chronology-of-nashville-airports|All of Nashville's airfields
+metro-d2099e05|nhn:2021/10/11/a-chronology-of-nashville-airports|All of Nashville's airfields
+hmdb-151762|nhd:2023/06/27/thomas-talbot|Who was Thomas Talbot
+metro-95d0e48e|nhd:2022/12/18/3791|Mill Creek Baptist graveyard
