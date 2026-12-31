@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Nashville history near me</title>
+<meta name="claude:search" content="A phone and tablet page listing historic places and markers around Nashville, nearest first, with a map, filters and search. Pick a spot or use your location to see what stood there. A historical marker finder and local history guide.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Near me">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<style>/*LEAFLET_CSS*/</style>
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#101614);--ink:light-dark(#14201c,#eef2ee);--mute:light-dark(#53605b,#a5b3ac);--line:light-dark(#d5dbd8,#2c3834);--plaque:#163f36;--metal:#e9d9a6;--act:light-dark(#163f36,#e9d9a6);--on:light-dark(#fff,#14201c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 -apple-system,system-ui,sans-serif;overflow-x:clip;-webkit-text-size-adjust:100%}
+h1,h2,h3{font-family:Rockwell,"Roboto Slab","Bitstream Charter",Georgia,serif;line-height:1.12;margin:0;text-wrap:balance}
+button,input,select{font:inherit;color:inherit}
+button{min-height:46px;border-radius:6px;border:1px solid var(--line);background:none;padding:0 16px;cursor:pointer}
+button.main{background:var(--metal);color:#14201c;border-color:var(--metal);font-weight:650}
+:focus-visible{outline:3px solid #c8912b;outline-offset:2px}
+a{color:var(--act)}
+.wrap{max-width:1160px;margin:auto;padding:0 16px}
+header{background:var(--plaque);color:#fff;padding:22px 0 26px}
+header h1{font-size:19px;color:var(--metal);margin-bottom:14px}
+#here{border:2px solid var(--metal);border-radius:10px;padding:20px;box-shadow:inset 0 0 0 4px var(--plaque),inset 0 0 0 5px #e9d9a688}
+#here h2{font-size:clamp(27px,6.5vw,42px)}
+#here p{margin:10px 0 0;max-width:62ch}#here .d{color:var(--metal);margin:0 0 6px;font-weight:600}
+.row{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px;align-items:center}
+header button:not(.main){border-color:#ffffff66;color:#fff}
+header select{min-height:46px;border-radius:6px;border:1px solid #ffffff66;background:#0f3029;color:#fff;padding:0 10px;font-size:16px;max-width:100%;flex:1 1 200px}
+main.wrap{display:grid;gap:24px;padding-top:18px;padding-bottom:40px}
+.tools{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:6px}
+.tools input{flex:1 1 100%;min-height:46px;font-size:16px;border:1px solid var(--line);border-radius:6px;background:none;padding:0 12px}
+.tools button{padding:0 14px;font-size:15px}.tools button[aria-pressed=true]{background:var(--act);color:var(--on);border-color:var(--act)}
+#map{height:46vh;min-height:300px;border-radius:8px;background:light-dark(#e6ebe8,#1b2522);z-index:0}
+ul{list-style:none;margin:0;padding:0}
+li button{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 14px;width:100%;text-align:left;border:0;border-bottom:1px solid var(--line);border-radius:0;padding:13px 2px}
+li b{font-size:17px;font-weight:620}li span{color:var(--mute);font-size:15px}li .m{color:var(--ink);font-variant-numeric:tabular-nums;white-space:nowrap}
+#more{width:100%;margin-top:14px}
+dialog{border:0;padding:0;background:var(--bg);color:var(--ink);width:min(680px,100%);max-width:100%;max-height:92dvh;margin:auto auto 0;border-radius:14px 14px 0 0}
+dialog::backdrop{background:#0009}
+@media(min-width:700px){dialog{margin:auto;border-radius:12px}}
+.in{padding:18px 20px 30px}.in h2{font-size:28px;margin:6px 0}.in p{margin:12px 0;max-width:65ch;white-space:pre-line}.in .q{color:var(--mute);font-size:15px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;color:var(--mute);font-size:15px}
+figure{margin:14px 0}figure img{width:100%;border-radius:6px;display:block}figcaption{font-size:14px;color:var(--mute);margin-top:4px}
+.links{display:grid;gap:2px;margin-top:14px}.links a{padding:11px 0;border-top:1px solid var(--line);font-weight:600}
+footer{border-top:1px solid var(--line);padding:18px 0 40px;color:var(--mute);font-size:14px}
+@media(min-width:900px){main.wrap{grid-template-columns:minmax(0,1fr) minmax(0,1.15fr)}.mapbox{order:2;position:sticky;top:16px;align-self:start}#map{height:calc(100vh - 32px);max-height:760px}}
+</style></head><body>
+<header><div class="wrap"><h1>Nashville history near me</h1>
+<section id="here" aria-live="polite"></section>
+<div class="row"><button class="main" id="loc">Find where I am</button><select id="spot" aria-label="Or pretend you are at"></select></div>
+</div></header>
+<main class="wrap">
+<div class="mapbox"><div id="map" role="region" aria-label="Map of historic places"></div></div>
+<section><div class="tools"><input id="q" type="search" placeholder="Search names and history" aria-label="Search"><span id="f" class="tools"></span></div>
+<ul id="list"></ul><button id="more">Show more places</button></section>
+</main>
+<footer><div class="wrap">Marker information and photos from <a href="https://www.hmdb.org/">HMdb.org</a>, credited to each contributor. Street name stories summarized from StyleBlueprint and WKRN. House histories summarized from <a href="https://www.historythroughhomes.com/">History Through Homes</a>. City markers from <a href="https://datanashvillegov-nashville.hub.arcgis.com/datasets/f33000bf629f49bd8eb3383fc42cbe8a_0/explore">Metro Nashville Open Data</a>. National Register places from <a href="https://en.wikipedia.org/wiki/National_Register_of_Historic_Places_listings_in_Davidson_County,_Tennessee">Wikipedia</a>, CC BY-SA. Non-commercial page. Locations can be off by a building or two.</div></footer>
+<dialog id="dlg" aria-labelledby="dt"></dialog>
+<script>/*LEAFLET_JS*/</script>
+<script>const PLACES=/*DATA*/[];const PREVIEW=/*PREVIEW*/false;</script>
+<script>{
+const $=i=>document.getElementById(i),esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const web=u=>/^https:\/\//.test(u||'')?u:'';
+const SRC={hmdb:['Marker','#b4531f'],nrhp:['National Register','#1f6f5c'],metro:['City marker','#2d5f9a'],home:['Historic home','#a87b12'],street:['Street name','#7a4fb0'],mine:['My places','#8a3a78']};
+const AT=75; // metres that count as "you are here"
+let me=null,acc=0,pretend=false,watch=null,first=false,shown=40,q='',on=new Set(Object.keys(SRC)),dot=null,ring=null;
+const rad=x=>x*Math.PI/180;
+function dist(a,b){const x=Math.sin(rad(b[0]-a[0])/2)**2+Math.cos(rad(a[0]))*Math.cos(rad(b[0]))*Math.sin(rad(b[1]-a[1])/2)**2;return 12742000*Math.asin(Math.sqrt(x))}
+function way(a,b){const y=Math.sin(rad(b[1]-a[1]))*Math.cos(rad(b[0])),x=Math.cos(rad(a[0]))*Math.sin(rad(b[0]))-Math.sin(rad(a[0]))*Math.cos(rad(b[0]))*Math.cos(rad(b[1]-a[1]));return ['north','northeast','east','southeast','south','southwest','west','northwest'][Math.round(((Math.atan2(y,x)*180/Math.PI+360)%360)/45)%8]}
+// distance from a to place p, and the closest point of p: streets carry their route in p.g
+function near(a,p){if(!p.g)return {d:dist(a,p.p),q:p.p};let b={d:1e12,q:p.p};const c=Math.cos(rad(a[0]));
+ for(const l of p.g)for(let i=1;i<l.length;i++){const [A,B]=[l[i-1],l[i]],u=(B[1]-A[1])*c,v=B[0]-A[0],L=u*u+v*v,k=L?Math.max(0,Math.min(1,((a[1]-A[1])*c*u+(a[0]-A[0])*v)/L)):0,q=[A[0]+k*v,A[1]+k*(B[1]-A[1])],d=dist(a,q);if(d<b.d)b={d,q}}return b}
+const rank=p=>p.s==='street'?2:p.s==='nrhp'?1:0;
+const far=m=>m<160?Math.max(10,Math.round(m*3.281/10)*10)+' ft':(m/1609.34).toFixed(m<16093?1:0)+' mi';
+const brief=p=>{const t=p.t||'';return t.length>230?t.slice(0,t.lastIndexOf(' ',220))+'…':t};
+const map=L.map('map',{scrollWheelZoom:false}).setView([36.1627,-86.7816],13);
+map.attributionControl.setPrefix('');
+if(!PREVIEW)L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'}).addTo(map);
+else map.attributionControl.addAttribution('Streets appear on the finished website');
+const pins=L.layerGroup().addTo(map),canvas=L.canvas({padding:.3,tolerance:10});
+function pool(){const w=q.toLowerCase().split(/\s+/).filter(Boolean);
+ let r=PLACES.filter(p=>on.has(p.s)&&w.every(x=>(p.n+' '+(p.t||'')+' '+(p.a||'')).toLowerCase().includes(x)));
+ if(me){r.forEach(p=>p.d=near(me,p).d);r.sort((a,b)=>a.d-b.d)}else r.sort((a,b)=>a.n.localeCompare(b.n));return r}
+function here(){const h=$('here');
+ if(!me){h.innerHTML='<h2>What happened here?</h2><p>'+(PREVIEW?'This preview cannot read your location. Pick a place below to see what you would get standing there.':'Tap Find where I am, or pick a place to look around from home.')+'</p>';return}
+ const all=PLACES.map(p=>({p,...near(me,p)})).sort((a,b)=>a.d-b.d),n=all.find(x=>x.p.s!=='street')||all[0];if(!n)return;
+ const at=all.filter(x=>x.d<=(x.p.s==='street'?20+Math.min(acc,20):(x.p.r||AT)+Math.min(acc,50)));
+ at.sort((a,b)=>rank(a.p)-rank(b.p)||a.d-b.d);const top=at[0]||n,away=!at.length,st=at.filter(x=>x.p.s==='street'&&x!==top).slice(0,2),more=at.length-1-st.length;
+ h.innerHTML='<p class="d">'+(away?'Nearest place, '+far(top.d)+' '+way(me,top.q):(pretend?'Pretending you are ':'You are ')+(top.p.s==='street'?'on':'at'))+'</p><h2>'+esc(top.p.n)+'</h2><p>'+esc(brief(top.p))+'</p><div class="row"><button data-id="'+esc(top.p.id)+'">Read more</button>'+st.map(x=>'<button data-id="'+esc(x.p.id)+'">Why it’s called '+esc(x.p.n)+'</button>').join('')+(more>0?'<span>'+more+' more right here, listed below</span>':'')+'</div>'+(acc>100?'<p>Your location is only accurate to about '+far(acc)+'. A phone outdoors does better.</p>':'')}
+function draw(){const r=pool();
+ $('list').innerHTML=r.slice(0,shown).map(p=>'<li><button data-id="'+esc(p.id)+'"><b>'+esc(p.n)+'</b><span class="m">'+(me?far(p.d):'')+'</span><span>'+esc(SRC[p.s][0]+(p.a?', '+p.a:''))+'</span></button></li>').join('')||'<li>No places match. Clear the search or turn a source back on.</li>';
+ $('more').hidden=r.length<=shown;here()}
+function plot(){pins.clearLayers();pool().sort((a,b)=>!!b.g-!!a.g).forEach(p=>(p.g?L.polyline(p.g,{renderer:canvas,color:SRC.street[1],weight:5,opacity:.55}):L.circleMarker(p.p,{renderer:canvas,radius:8,color:'#fff',weight:2,fillColor:SRC[p.s][1],fillOpacity:1})).on('click',()=>open(p.id)).addTo(pins))}
+function open(id){const p=PLACES.find(x=>x.id===id);if(!p)return;const D=$('dlg'),nr=me&&near(me,p);
+ D.innerHTML='<div class="in"><div class="top"><span>'+esc(SRC[p.s][0]+(me?', '+far(nr.d)+' away':''))+'</span><button id="x">Close</button></div><h2 id="dt">'+esc(p.n)+'</h2><div class="q">'+esc(p.a)+'</div>'
+ +(PREVIEW?'':(p.ph||[]).filter(f=>web(f[0])).map(f=>'<figure><img loading="lazy" alt="'+esc(p.n)+'" src="'+esc(f[0])+'"><figcaption>Photo: '+esc(f[1])+(p.s==='hmdb'?', from HMdb.org':'')+'</figcaption></figure>').join(''))
+ +'<p>'+esc(p.t)+'</p>'+(p.c?'<p class="q">'+esc(p.c)+'</p>':'')
+ +'<div class="links">'+(web(p.u)?'<a target="_blank" rel="noopener" href="'+esc(p.u)+'">'+(p.s==='hmdb'?'Full marker text and photos on HMdb.org':p.s==='nrhp'?'Look it up on Wikipedia':p.s==='street'?'Read the article on '+esc(p.w):p.s==='home'?'Full story on History Through Homes':p.s==='metro'?'About the city marker program':'Read more')+'</a>':'')+(p.l||[]).filter(x=>web(x[1])).map(x=>'<a target="_blank" rel="noopener" href="'+esc(x[1])+'">'+esc(x[0])+'</a>').join('')
+ +'<a target="_blank" rel="noopener" href="https://maps.apple.com/?daddr='+(nr?nr.q:p.p).join(',')+'">Directions</a></div></div>';
+ D.querySelectorAll('img').forEach(i=>i.onerror=()=>i.closest('figure').remove());
+ $('x').onclick=()=>D.close();D.showModal();D.scrollTop=0}
+function place(ll,a,fake){me=ll;acc=a;pretend=fake;
+ if(dot){dot.remove();ring.remove()}
+ ring=L.circle(ll,{radius:Math.max(a,5),weight:1,color:'#1463d8',fillOpacity:.12,interactive:false}).addTo(map);
+ dot=L.circleMarker(ll,{radius:8,color:'#fff',weight:3,fillColor:'#1463d8',fillOpacity:1,interactive:false}).addTo(map);
+ if(first||fake){map.setView(ll,16);first=false}draw()}
+function stop(){if(watch!==null)navigator.geolocation.clearWatch(watch);watch=null;$('loc').textContent='Find where I am'}
+$('loc').hidden=PREVIEW;
+$('loc').onclick=()=>{if(watch!==null){stop();return}
+ if(!navigator.geolocation){$('here').innerHTML='<h2>Location is not available</h2><p>This browser cannot share a location. Pick a place instead.</p>';return}
+ first=true;$('spot').value='';$('loc').textContent='Looking…';
+ watch=navigator.geolocation.watchPosition(g=>{$('loc').textContent='Stop following me';const c=[g.coords.latitude,g.coords.longitude];if(!me||pretend||first||dist(me,c)>8||g.coords.accuracy<acc*.7)place(c,g.coords.accuracy,false)},
+ e=>{if(e.code!==1&&me&&!pretend)return;stop();$('here').innerHTML='<h2>I could not find you</h2><p>'+(e.code===1?'Location is turned off for this page. On iPhone or iPad, open Settings, then Privacy & Security, Location Services, Safari Websites, and choose While Using. Then reload.':'No location signal yet. Step outside or turn on Wi-Fi, then try again.')+'</p>'},{enableHighAccuracy:true,maximumAge:5000,timeout:30000})};
+$('spot').innerHTML='<option value="">Pretend I am at…</option>'+[...PLACES].sort((a,b)=>a.n.localeCompare(b.n)).map(p=>'<option value="'+esc(p.id)+'">'+esc(p.n+(p.s==='nrhp'?' (National Register)':''))+'</option>').join('');
+$('spot').onchange=e=>{const p=PLACES.find(x=>x.id===e.target.value);if(p){stop();place(p.p,0,true)}};
+$('f').innerHTML=Object.keys(SRC).filter(k=>PLACES.some(p=>p.s===k)).map(k=>'<button aria-pressed="true" data-s="'+k+'">'+SRC[k][0]+'s</button>').join('').replace('Registers','Register').replace('placess','places');
+$('f').onclick=e=>{const b=e.target.closest('[data-s]');if(!b)return;const k=b.dataset.s;on.has(k)?on.delete(k):on.add(k);b.setAttribute('aria-pressed',on.has(k));shown=40;draw();plot()};
+let t;$('q').oninput=e=>{q=e.target.value;shown=40;clearTimeout(t);t=setTimeout(()=>{draw();plot()},150)};
+$('more').onclick=()=>{shown+=40;draw()};
+document.addEventListener('click',e=>{const b=e.target.closest('button[data-id]');if(b)open(b.dataset.id);if(e.target===$('dlg'))$('dlg').close()});
+draw();plot();
+}</script></body></html>

@@ -1,0 +1,91 @@
+Acme Farm Supply Building|36.1619,-86.7744|101 Broadway|1998
+Airdrie|36.1031,-86.7318|3210 Avenal Ave.|2005
+Alumni Memorial Hall, Vanderbilt University|36.1481,-86.8033|2205 West End Ave.|2011
+American Baptist Theological Seminary Historic District|36.2026,-86.7899|1800 Baptist World Center Dr.|2013
+Beech Grove|36.0233,-87.0229|8423 Old Harding Pike|2007
+Belair|36.1692,-86.6875|2250 Lebanon Rd.|1971
+Belle Meade Plantation|36.1056,-86.8644|Harding Rd. at Leake Ave.|1969
+Belle Meade Apartments|36.0964,-86.8578|715 Belle Meade Blvd.|1984
+Belle Meade Golf Links Subdivision Historic District|36.1019,-86.8633|Around Windsor Dr. and Blackburn Ave.|2004
+Belle Vue|36.0665,-86.9381|7306 Old Harding Rd.|1973
+Belmont Mansion|36.1358,-86.7947|Belmont Blvd.|1971
+Belmont-Hillsboro Historic District|36.1300,-86.7978|Around Belmont Blvd. and Magnolia Blvd.|1980
+Bennie-Dillon Building|36.1622,-86.7831|702 Church St.|1984
+Broadway Historic District|36.1611,-86.7772|Broadway, 2nd to 5th Aves.|1980
+James Buchanan House|36.1447,-86.6572|2910 Elm Hill Pike|1984
+Buena Vista Historic District|36.1761,-86.7972|Near I-65 and US 41|1980
+Cameron School|36.1486,-86.7642|1034 1st Ave. S.|2005
+Cane Ridge Cumberland Presbyterian Church|36.0017,-86.6339|Old Hickory Blvd., Antioch|1976
+Capers C.M.E. Church|36.1594,-86.7953|319 15th Ave. N.|1985
+Carnegie Library, Fisk University|36.1678,-86.8050|17th Ave. N.|1985|Built in 1908 and designed by Moses McKissack III. It is now an academic building.
+Cartwright-Moss House|36.3036,-86.7228|760 Old Dickerson Pike, Goodlettsville|1979
+Castner-Knott Building|36.1625,-86.7822|616-618 Church St.|1999
+Centennial Park|36.1496,-86.8129|West End Ave. at 25th Ave. N.|2008
+Cheekwood|36.0863,-86.8740|1200 Forrest Park Dr.|2000
+Christ Church|36.1589,-86.7833|900 Broadway|1978
+Church of the Assumption|36.1753,-86.7917|1227 7th Ave. N.|1977
+Cleveland Hall|36.2294,-86.6272|4041 Old Hickory Blvd.|1971
+Clover Bottom Farm|36.1697,-86.6494|2941 Lebanon Rd.|1975
+Club Baron|36.1681,-86.8180|2614 Jefferson St.|2026
+Cummins Station|36.1553,-86.7828|Demonbreun St. and 10th Ave. S.|1983
+Davidson County Courthouse|36.1672,-86.7786|Public Square|1987
+Demonbreun's Cave|36.1653,-86.7158|1700 Omohundro Dr.|1980
+Arthur J. Dyer Observatory|36.0521,-86.8048|1000 Oman Dr., Brentwood|2009
+East Nashville Historic District|36.1775,-86.7450|Around Gallatin Pike and Russell St.|1982
+Edgefield Historic District|36.1728,-86.7578|Around Woodland St. and Shelby Ave.|1977
+Eighth Avenue South Reservoir|36.1392,-86.7803|8th Ave. S.|1978
+Elm Street Methodist Church|36.1531,-86.7733|616 5th Ave. S.|1984
+Exit/In|36.1514,-86.8043|2208 Elliston Pl.|2023
+Federal Office Building (Customs House)|36.1586,-86.7814|701 Broadway|1972|The 1877 Federal Custom House and Courthouse.
+Fifth Avenue Historic District|36.1639,-86.7806|Church and Union Sts., 4th to 6th Aves.|1983
+First Presbyterian Church|36.1628,-86.7797|154 5th Ave. N.|1970
+Fisk University Historic District|36.1678,-86.8047|Around 17th Ave. N. and Jefferson St.|1978
+Jubilee Hall, Fisk University|36.1689,-86.8047|17th Ave. N.|1971
+Fort Negley|36.1450,-86.7744|Ridley Blvd. and Chestnut St.|1975
+Germantown Historic District|36.1767,-86.7903|Around Jefferson, Hume and 3rd|1979
+Glen Leven|36.1036,-86.7715|4000 Franklin Rd.|2008
+Grand Ole Opry House|36.2064,-86.6917|2804 Opryland Dr.|2015|The main home of the Grand Ole Opry since 1974.
+Grassmere|36.0878,-86.7406|Nolensville Rd.|1984|A plantation house on the site of today's Nashville Zoo.
+Hermitage Hotel|36.1631,-86.7836|231 6th Ave. N.|1975|A National Historic Landmark since 2020 for its role in the women's suffrage movement.
+The Hermitage|36.2150,-86.6117|About 12 miles east of Nashville, Hermitage|1966
+Hillsboro-West End Historic District|36.1333,-86.8067|Around West End, 31st and 21st Aves.|1993
+Holly Street Fire Hall|36.1750,-86.7417|1600 Holly St.|1982
+Holy Trinity Church|36.1528,-86.7758|615 6th Ave. S.|1972
+Hume-Fogg High School|36.1594,-86.7819|700 Broadway|1974
+Marathon Motor Works|36.1647,-86.7956|1200-1310 Clinton St.|1996
+Morris Memorial Building|36.1669,-86.7803|330 Charlotte Ave.|1985
+Mount Olivet Cemetery|36.1506,-86.7328|1101 Lebanon Pike|2005
+Nashville Arcade|36.1642,-86.7800|Between 4th and 5th Aves.|1973
+Nashville Children's Museum|36.1542,-86.7681|724 2nd Ave. S.|1971|Originally the University of Nashville's Literary Department building, begun in 1853 and designed by Adolphus Heiman.
+Nashville City Cemetery|36.1475,-86.7700|1001 4th Ave. S.|1972
+Nashville National Cemetery|36.2411,-86.7264|1420 Gallatin Rd. S.|1996
+Nashville Union Station and Trainshed|36.1567,-86.7844|Broadway and 10th Ave.|1969
+Newsom's Mill|36.0803,-86.9964|On the Big Harpeth River|1976
+Noel Hotel|36.1639,-86.7794|200-204 4th Ave. N.|1984
+Old Hickory Historic District|36.2589,-86.6450|Around Hadley Ave. and Riverside Dr.|1985
+The Parthenon|36.1497,-86.8136|Centennial Park|1972
+Peabody College for Teachers|36.1417,-86.7986|21st Ave. S. and Edgehill Ave.|1966
+Pearl High School|36.1619,-86.8003|613 17th Ave. N.|2002
+Printers Alley Historic District|36.1642,-86.7786|Between 3rd and 4th Aves.|1982
+RCA Studio B|36.1500,-86.7929|1611 Roy Acuff Pl.|2012
+RCA Victor Studios Building|36.1497,-86.7931|30 Music Square W.|2015
+Riverwood|36.2000,-86.7100|1833 Welcome Lane|1977
+Rutledge Hill Historic District|36.1553,-86.7692|Around Middleton and 2nd|1980
+Ryman Auditorium|36.1608,-86.7789|116 5th Ave. N.|1971
+St. Ann's Episcopal Church|36.1717,-86.7656|419 Woodland St.|1983
+St. Mary's Catholic Church|36.1658,-86.7814|330 5th Ave. N.|1970
+Scarritt College Historic District|36.1461,-86.7967|19th Ave. S.|1982
+Second Avenue Commercial District|36.1639,-86.7764|2nd Ave. near Broadway|1972
+Shelby Street Bridge|36.1619,-86.7719|Over the Cumberland River|1986
+Stone Hall|36.1878,-86.6328|1014 Stones River Rd.|2010
+Sunnyside|36.1192,-86.7889|3000 Granny White Pike|1974
+Tennessee State Capitol|36.1658,-86.7842|Capitol Hill|1970
+Tennessee State University Historic District|36.1667,-86.8300|3500 John A. Merritt Blvd.|1996
+Tennessee War Memorial|36.1643,-86.7839|301 6th Ave. N.|2017
+Travellers' Rest|36.0770,-86.7637|Franklin Rd.|1969
+Tulip Grove|36.2125,-86.6058|Lebanon Rd., Hermitage|1970
+Two Rivers|36.1897,-86.6775|3130 McGavock Pike|1972
+US Post Office (901 Broadway)|36.1578,-86.7839|901 Broadway|1984
+Warner Park Historic Park|36.0631,-86.8917|Belle Meade Blvd. and SR 100|1984
+Whites Creek Historic District|36.2589,-86.8286|Whites Creek Pike and Old Hickory Blvd.|1984
+Woodlawn|36.1219,-86.8453|127 Woodmont Blvd.|1978
