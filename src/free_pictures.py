@@ -20,7 +20,7 @@ M={
 'loc2018666998':(['Fort Casino on McCampbells Hill'],'The Union outer line at Nashville, 1864.',(.03,.03,.88,.95)),
 'loc2007662878':(['Fort Negley Park on St. Cloud Hill'],'Looking northeast from Fort Negley, 1864.',(.1,.17,.9,.94)),
 '74040':(['Public Square'],'The courthouse and city hall, postcard from about 1930 to 1945.',(.01,.02,.99,.98)),
-'74042':(['Meharry Medical College'],'Postcard from about 1930 to 1945.',(.01,.02,.99,.98)),
+'74042':(['Meharry Medical College'],'Postcard from about 1930 to 1945.',(.01,.105,.99,.98)),
 '74048':(['Fort Nashborough - 1700’s'],'The replica fort, postcard from about 1930 to 1945.',(.01,.02,.99,.98)),
 '79837':(['James Robertson Hotel'],'Old postcard of the hotel.',(.04,.02,.94,.98)),
 'Memorial-Square-looking':(['Memorial Square view from Capitol','War Memorial and Legislative Plaza 1930’s','Andrew Jackson Hotel'],'Memorial Square from the Capitol grounds, postcard from about 1930 to 1945. The Andrew Jackson Hotel is at left.',(.01,.02,.99,.98)),
